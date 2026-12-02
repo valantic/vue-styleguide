@@ -203,7 +203,7 @@
       'header'
       'sidebar'
       'demo';
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto;
     margin: #{$content-padding * 2} 0;
     background-color: var(--vas-theme-background-content);
@@ -217,7 +217,7 @@
     }
 
     &--force-configuration-top {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       grid-template-areas:
         'header'
         'sidebar'

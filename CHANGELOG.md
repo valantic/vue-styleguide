@@ -2,6 +2,9 @@
 
 ## unreleased
 
+- [fix] `c-vas-demo-card`: the single-column layout (narrow viewports) no longer grows to the width of wide demo content, so
+  wide demos can scroll or shrink instead of overflowing the card.
+
 ## v2.3.2
 
 - [fix] Sidebar flyout uses the full viewport width below 768px (`sm` breakpoint) instead of a fixed 440px; the toggle handle
